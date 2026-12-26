@@ -12,3 +12,11 @@ The focus areas include:
 
 These programs were created as learning exercises and refined through
 debugging and experimentation.
+
+---
+
+## Author
+
+**Swaroop Shankar M**
+
+GitHub: [@swaroopshbat](https://github.com/swaroopshbat)
